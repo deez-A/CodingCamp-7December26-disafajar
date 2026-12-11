@@ -2,38 +2,40 @@
 
 **Understand where your money goes.**
 
-Folio is a responsive personal expense tracker with a Modern Fintech interface, developed as a final project for RevoU Coding Camp.
+Folio is a responsive personal expense tracker featuring a Modern Fintech interface, developed as a final project for RevoU Coding Camp.
 
 ## Live Demo
 
-[Launch Folio](https://deez-a.github.io/CodingCamp-7December26-disafajar/)
+**[Launch Folio — Expense & Budget Visualizer](https://deez-a.github.io/CodingCamp-7December26-disafajar/)**
 
 ## Features
 
 - Add and delete transactions with input validation.
-- Automatic total spending calculation.
+- Real-time total spending calculation.
 - Interactive spending distribution charts.
 - Expense categories: Food, Transport, and Fun.
-- Sort transactions by amount, category, or date.
-- Monthly spending summary.
-- Persistent dark/light mode.
+- Transaction sorting by amount, category, and date.
+- Monthly spending summaries.
+- Dark/light mode with persistent preferences.
 - LocalStorage data persistence.
-- Responsive mobile and desktop layouts.
+- Responsive mobile, tablet, and desktop layouts.
 
 ## Tech Stack
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Chart.js 4.4.9
-- LocalStorage API
-- GitHub Pages
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive design |
+| Vanilla JavaScript | Application logic |
+| Chart.js | Data visualization |
+| LocalStorage | Client-side persistence |
+| GitHub Pages | Deployment |
 
 No backend, frameworks, or build tools required.
 
-## Design
+## Design Concept
 
-Modern Fintech with charcoal black (`#111310`) and electric lime (`#C5F36B`), featuring strong typography, responsive layouts, and subtle CSS micro-interactions.
+Modern Fintech — combining charcoal black (`#111310`) and electric lime (`#C5F36B`) with strong financial typography, clean layouts, and subtle micro-interactions.
 
 ## Project Structure
 
@@ -47,26 +49,20 @@ Modern Fintech with charcoal black (`#111310`) and electric lime (`#C5F36B`), fe
 └── .gitignore
 ```
 
-## Getting Started
-
-1. Clone or download this repository.
-2. Open `index.html` in your browser.
-3. Start recording your expenses.
-
-An internet connection is required to load Chart.js. All transaction data is stored locally in the browser.
-
 ## Testing
 
-- 75/75 functional checks passed, as reported by Kiro.
+- 75/75 functional checks passed.
 - Verified on Microsoft Edge.
-- Dark mode visual review at 360, 390, 768, 1024, and 1440px.
+- Dark mode visual review across five responsive breakpoints: 360, 390, 768, 1024, and 1440px.
 - Chrome, Firefox, and Safari verification pending.
+
+## Data & Privacy
+
+Transactions and theme preferences are stored locally in the browser. No account registration or backend database is required. Internet access is required to load Chart.js.
 
 ## Author
 
-**Disa Fajar** — [@deez-A](https://github.com/deez-A)
-
-RevoU Coding Camp — Final Project
+**Disa Fajar**
 
 ---
 
